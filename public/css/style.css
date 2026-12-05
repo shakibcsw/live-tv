@@ -707,31 +707,24 @@ main {
   gap: 0.85rem;
 }
 
-@media (min-width: 480px) {
+@media (min-width: 600px) {
   .cards-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
   }
 }
 
-@media (min-width: 768px) {
-  .cards-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.25rem;
-  }
-}
-
-@media (min-width: 1024px) {
+@media (min-width: 900px) {
   .cards-grid {
     grid-template-columns: repeat(3, 1fr);
-    gap: 1.25rem;
+    gap: 1.15rem;
   }
 }
 
-@media (min-width: 1400px) {
+@media (min-width: 1240px) {
   .cards-grid {
     grid-template-columns: repeat(4, 1fr);
-    gap: 1.5rem;
+    gap: 1.25rem;
   }
 }
 
@@ -743,6 +736,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+  min-width: 0;
   transition: border-color 0.15s ease, background-color 0.15s ease;
   position: relative;
 }
@@ -755,11 +749,13 @@ main {
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.75rem;
+  min-width: 0;
 }
 .card-identity {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  flex: 1;
   min-width: 0;
 }
 
@@ -795,6 +791,7 @@ main {
 }
 
 .card-titles {
+  flex: 1;
   min-width: 0;
 }
 .card-name {
@@ -804,12 +801,18 @@ main {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  min-width: 0;
+  max-width: 100%;
 }
 .card-meta {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: var(--muted-foreground);
   margin-top: 0.1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
 }
 
 .epg-badge {
@@ -915,7 +918,8 @@ main {
 }
 .filter-search-input {
   flex: 1;
-  min-width: 240px;
+  width: 100%;
+  min-width: 0;
   height: 40px;
   background-color: var(--surface-card);
   border: 1px solid var(--border);
